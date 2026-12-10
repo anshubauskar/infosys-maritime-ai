@@ -134,20 +134,11 @@ Milestone4/
 ├── README_Milestone4.md
 ├── GITHUB_SUBMISSION_CHECKLIST.md
 ├── screenshots/
-├── presentation/
-├── static/
-└── [Python application, agent, Copilot, RAG, database and test modules]
+└── static/
 ```
 
 ## Team and mentor
 
 - Project: FreightQuote AI — Agentic AI for Maritime Freight Pricing and Route Optimization
 - Mentor: Mohamedsipli M
-- Team roster: complete the names and assigned contributions in `README_Milestone4.md` before submission.
-
-## Security before publishing
-
-- `.env`, database files, runtime logs, generated documents and local runtime data are excluded from this GitHub package.
-- Keep credentials, API tokens, real customer records and private datasets out of Git.
-- Rotate any secret that may have been present in an earlier local copy.
-- Review all screenshots for passwords, email addresses, tokens and personal information before committing.
+- Team Members: Anshu Bauskar, Bhargav Srikar Chegu, Md Shahabuddin, Ankit Kumar, Sahana NS
