@@ -68,6 +68,34 @@ The repository includes `.env.example`. Copy it to `.env` and set a unique `JWT_
 
 The standard Compose file sets the application to the lightweight CPU-safe configuration. The optional `docker-compose.gpu.yml` is only for a supported native Linux Docker host with NVIDIA Container Toolkit.
 
+## Application screenshots
+
+The following screenshots show the Docker deployment, agent health, Copilot teaching workflow and Copilot responses. Select an image or its **View full screenshot** link to open the full-size evidence.
+
+### 1. Docker status
+
+![Docker status](screenshots/Docker%20status.png)
+
+[View full screenshot — Docker status](screenshots/Docker%20status.png)
+
+### 2. Agent health
+
+![Agent health](screenshots/Agent%20Health.png)
+
+[View full screenshot — Agent Health](screenshots/Agent%20Health.png)
+
+### 3. Teach Copilot
+
+![Teach Copilot](screenshots/Teach%20copilot.png)
+
+[View full screenshot — Teach Copilot](screenshots/Teach%20copilot.png)
+
+### 4. AI Copilot
+
+![AI Copilot](screenshots/Copilot%20AI.png)
+
+[View full screenshot — Copilot AI](screenshots/Copilot%20AI.png)
+
 ## Milestone 4 completion evidence
 
 The mentor's acceptance checklist requires evidence from the running application. The source package alone does not prove these runtime targets have passed.
@@ -115,4 +143,11 @@ Milestone4/
 
 - Project: FreightQuote AI — Agentic AI for Maritime Freight Pricing and Route Optimization
 - Mentor: Mohamedsipli M
-- Team Members: Anshu Bauskar, Bhargav Srikar Chegu, Md Shahabuddin, Ankit Kumar, Sahana NS
+- Team roster: complete the names and assigned contributions in `README_Milestone4.md` before submission.
+
+## Security before publishing
+
+- `.env`, database files, runtime logs, generated documents and local runtime data are excluded from this GitHub package.
+- Keep credentials, API tokens, real customer records and private datasets out of Git.
+- Rotate any secret that may have been present in an earlier local copy.
+- Review all screenshots for passwords, email addresses, tokens and personal information before committing.
